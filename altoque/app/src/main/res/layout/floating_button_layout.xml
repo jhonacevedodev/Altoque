@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ImageView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="60dp"
+    android:layout_height="60dp"
+    android:src="@drawable/ic_screenshot"
+    android:background="@drawable/floating_button_bg"
+    android:contentDescription="@string/floating_button_description"
+    android:padding="16dp"
+    android:scaleType="centerInside"
+    android:elevation="8dp" />

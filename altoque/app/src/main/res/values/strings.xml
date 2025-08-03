@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">AltOque</string>
+    <string name="floating_button_description">Botón flotante para capturar pantalla</string>
+    <string name="screenshot_saved">Captura guardada en: %s</string>
+    <string name="screenshot_failed">Error al capturar pantalla</string>
+    <string name="permission_required">Se requieren permisos para funcionar</string>
+    <string name="grant_permission">Otorgar Permisos</string>
+    <string name="start_service">Iniciar Servicio</string>
+    <string name="stop_service">Detener Servicio</string>
+    <string name="service_running">Servicio de captura activo</string>
+</resources>
